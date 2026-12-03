@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">ROCTECH case assistant</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="head">
+    <div class="brand-mark" id="brandMark">R</div>
+    <div class="head-text">
+      <h1 id="headTitle">ROCTECH case assistant</h1>
+      <p id="headSub">Machine specs · company facts · 12 customer cases</p>
+    </div>
+    <button class="reset" id="resetBtn" title="Clear conversation">Clear</button>
+  </header>
+
+  <div class="chat" id="chat" role="log" aria-live="polite"></div>
+
+  <div class="starters" id="starters" aria-label="Suggested questions"></div>
+
+  <form class="composer" id="composer" autocomplete="off">
+    <input id="input" type="text" placeholder="Ask about a machine, a spec, or a customer case…" aria-label="Your question">
+    <button type="submit" id="sendBtn" aria-label="Send">Send</button>
+  </form>
+
+  <p class="footer" id="footer">Runs entirely in your browser. No API key, no tracking.</p>
+</div>
+
+<script src="knowledge-base.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
